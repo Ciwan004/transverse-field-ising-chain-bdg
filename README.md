@@ -1,6 +1,6 @@
-# Transverse-Field Ising Chain: Lecture Notes, BdG Spectrum, and Kibble--Zurek Scaling
+# Transverse-Field Ising Chain: BdG Spectrum, and Kibble--Zurek Scaling
 
-Hello, I am **Civan Yıldırım**, an undergraduate **Physics Engineering** student at **Hacettepe University**.  This repository contains the lecture-note and numerical parts of my graduation project on the one-dimensional transverse-field Ising model (TFIM).
+Hello, I am **Civan Yıldırım**, an undergraduate **Physics Engineering** student at **Hacettepe University**. This repository contains the numerical part of my graduation project on the one-dimensional transverse-field Ising model (TFIM).
 
 The main goal of this repository is to present the subject in a compact and readable way: starting from the classical one-dimensional Ising model, then moving to the quantum Ising chain, the Jordan--Wigner transformation, the Bogoliubov--de Gennes (BdG) formalism, and finally a simple numerical discussion of observables and Kibble--Zurek scaling.
 
@@ -8,10 +8,6 @@ The main goal of this repository is to present the subject in a compact and read
 
 ```text
 .
-├── lecture_notes/
-│   ├── main.tex
-│   ├── lecturenotes_eng.tex
-│   └── Figures/
 ├── notebooks/
 │   ├── 01_homogeneous_bdg.ipynb
 │   ├── 02_disordered_open_chain.ipynb
@@ -54,18 +50,6 @@ python run_all.py
 
 This executes the notebooks in order and regenerates the PNG/PDF figures in the common `figures/` folder.
 
-## Lecture notes
-
-The `lecture_notes/` folder contains my English lecture notes in LaTeX format.  The notes collect the theoretical background and the main figures used in the report.  The figure files used by the LaTeX document are stored in `lecture_notes/Figures/`.
-
-To compile the lecture notes locally:
-
-```bash
-cd lecture_notes
-pdflatex main.tex
-pdflatex main.tex
-```
-
 ## Kibble--Zurek result
 
 The last notebook estimates the defect density by averaging independent Landau--Zener mode probabilities over positive momenta.  The log-log fit gives an exponent close to `-0.5`, consistent with the one-dimensional TFIM scaling
@@ -78,6 +62,6 @@ The generated numerical data are written to `results/kibble_zurek_scaling.csv`, 
 
 ## Feedback note
 
-These notes and codes were prepared as part of my undergraduate learning process.  Although I tried to keep the material as clear and consistent as possible, there may still be mistakes, missing details, or unclear points.  If you notice any issue, please feel free to let me know or open an issue in the repository.
+These notebooks and codes were prepared as part of my undergraduate learning process.  Although I tried to keep the material as clear and consistent as possible, there may still be mistakes, missing details, or unclear points.  If you notice any issue, please feel free to let me know or open an issue in the repository.
 
 In the future, I would like to extend this study toward **quantum optics**, **quantum circuits**, and related quantum-technology applications.
